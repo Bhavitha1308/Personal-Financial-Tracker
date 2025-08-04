@@ -1,0 +1,623 @@
+/* ===== General Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ===== Navigation ===== */
+header {
+    background: #4CAF50;
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    background: white;
+    color: #4CAF50;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 1rem;
+}
+
+.btn {
+    background: white;
+    color: #4CAF50;
+    padding: 12px 20px;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ddd;
+}
+
+/* ===== Features Section ===== */
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.feature-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.feature-card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== Tracker Page ===== */
+.tracker-page {
+    width: 85%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.summary, .form, .history {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+/* ===== Forms (Login & Signup) ===== */
+.form-page {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.form-page h2 {
+    margin-bottom: 15px;
+}
+
+.form-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-page input, .form-page button {
+    padding: 10px;
+}
+
+.form-page button {
+    background: #4CAF50;
+    color: white;
+}
+
+.form-page p {
+    margin-top: 10px;
+}
+
+/* ===== About Page ===== */
+.about-page {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.about-page ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
+
+.about-page {
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.about-page h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.about-page p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.about-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.about-card {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-card h3 {
+    color: #4CAF50;
+    margin-bottom: 8px;
+}
+
+.about-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+/* Intro Section for Tracker */
+.tracker-intro {
+    text-align: center;
+    padding: 30px 20px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+.tracker-intro h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Make Tracker Page Cards Look Nice */
+.tracker-page {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.summary, .form, .history {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.summary p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.history ul {
+    list-style: none;
+    padding: 0;
+}
+
+.history li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+/* HOW IT WORKS */
+.how-it-works {
+    padding: 40px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.step {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.step h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+/* CTA SECTION */
+.cta {
+    text-align: center;
+    padding: 40px 20px;
+    background: #4CAF50;
+    color: white;
+}
+
+.cta h2 {
+    margin-bottom: 20px;
+}
+
+.cta .btn {
+    background: white;
+    color: #4CAF50;
+}
+/* Full height layout for signup page */
+.signup-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Center the signup form in available space */
+.signup-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Signup box styling */
+.signup-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.signup-box h2 {
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+.signup-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.signup-box input, .signup-box button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.signup-box button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.signup-box button:hover {
+    background: #45a049;
+}
+
+/* Footer stays at bottom */
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+/* Full height layout for login page */
+.login-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Center the login form in available space */
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login box styling (same as signup) */
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-box input, .login-box button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #45a049;
+}
+
+/* Footer stays at bottom */
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+/* Full height layout */
+.about-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main content takes remaining space */
+.about-container {
+    flex: 1;
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* Cards styling */
+.about-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.about-card h3 {
+    color: #4CAF50;
+}
+
+.about-card p {
+    color: #555;
+}
+
+/* Footer always at bottom */
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+/* Full height layout for tracker page */
+.tracker-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Intro section styling */
+.tracker-intro {
+    text-align: center;
+    padding: 30px 20px;
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+/* Main tracker grid layout */
+.tracker-page {
+    flex: 1;
+    width: 85%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.summary, .form, .history {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.summary p {
+    margin: 5px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.history ul {
+    list-style: none;
+    padding: 0;
+}
+
+.history li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+/* Footer */
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+
+
+
+
+

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="tracker-body">
+
+<!-- HEADER -->
+<header>
+    <nav>
+        <h1 class="logo">💰 Finance Tracker</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tracker.html" class="active">Tracker</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- INTRO -->
+<section class="tracker-intro">
+    <h2>Personal Finance Tracker</h2>
+    <p>Use this tool to record your <strong>income and expenses</strong>, 
+       see your <strong>total balance</strong>, and track your spending history.</p>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="tracker-page">
+    
+    <!-- Add Transaction Form (First) -->
+    <div class="form">
+        <h2>Add Transaction</h2>
+        <form>
+            <input type="text" placeholder="Description (e.g. Salary, Groceries)" required>
+            <input type="number" placeholder="Amount" required>
+            <select>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <select>
+                <option value="">Select Category</option>
+                <option value="food">Food 🍔</option>
+                <option value="transport">Transport 🚗</option>
+                <option value="shopping">Shopping 🛍</option>
+                <option value="bills">Bills 💡</option>
+                <option value="entertainment">Entertainment 🎬</option>
+                <option value="other">Other 📌</option>
+            </select>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+
+    <!-- Summary (Second) -->
+    <div class="summary">
+        <h2>Summary</h2>
+        <p><strong>Total Income:</strong> ₹50,000</p>
+        <p><strong>Total Expenses:</strong> ₹15,000</p>
+        <p><strong>Balance:</strong> ₹35,000</p>
+    </div>
+
+    <!-- Transaction History (Last) -->
+    <div class="history">
+        <h2>Transaction History</h2>
+        <ul>
+            <li class="income">💵 Salary (Work) + ₹50,000</li>
+            <li class="expense">🛍 Groceries (Food) - ₹3,000</li>
+            <li class="expense">💡 Electric Bill (Bills) - ₹2,000</li>
+            <li class="expense">🎬 Movie Tickets (Entertainment) - ₹1,500</li>
+            <li class="expense">👕 Shopping (Clothes) - ₹8,500</li>
+        </ul>
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Personal Finance Tracker | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
